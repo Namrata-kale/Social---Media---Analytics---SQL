@@ -33,3 +33,12 @@ Analyzed social media data using SQL to understand user engagement, activity and
 
 ## Business Insights
 Identified engagement patterns and inactive users to help social media teams improve user retention and engagement strategies.
+
+## Project Contribution
+
+This project demonstrates SQL-based data analysis,
+user engagement insights, and business recommendations.
+
+## Collaboration Practice
+
+Learning GitHub branching, commits, and pull request workflows.

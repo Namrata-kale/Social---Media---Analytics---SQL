@@ -13,6 +13,12 @@ Analyzed social media data using SQL to understand user engagement, activity and
 
 ## Analysis Performed
 - User engagement analysis
+
+- ## Future Improvements
+
+- Add advanced SQL analysis.
+- Identify user engagement trends.
+- Develop actionable business recommendations.
 - Likes and comments analysis
 - Inactive user identification
 - User activity analysis
